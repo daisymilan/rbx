@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Custom scrollbar ───────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #1e293b; }
+::-webkit-scrollbar-thumb { background: #f97316; border-radius: 2px; }
+
+/* ─── Utility classes ────────────────────────────────────── */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2 bg-accent hover:bg-accent-dark text-white font-bold rounded
+           transition-colors duration-150 tracking-wider uppercase text-sm
+           active:scale-95;
+  }
+  .btn-secondary {
+    @apply px-6 py-2 bg-surface-3 hover:bg-slate-600 text-white font-semibold rounded
+           transition-colors duration-150 tracking-wider uppercase text-sm;
+  }
+  .panel {
+    @apply bg-surface-2 border border-surface-3 rounded-lg;
+  }
+  .hud-text {
+    @apply font-mono text-sm text-white drop-shadow-md;
+  }
+  .game-title {
+    @apply font-game font-black tracking-widest uppercase;
+  }
+}
+
+/* ─── Hit flash overlay ───────────────────────────────────── */
+.hit-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(255, 30, 30, 0.45) 100%);
+  animation: hitFlash 0.3s ease-out forwards;
+}
+
+@keyframes hitFlash {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* ─── Kill streak badge ───────────────────────────────────── */
+.streak-badge {
+  animation: streakPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes streakPop {
+  0%   { transform: scale(0.5) translateY(20px); opacity: 0; }
+  70%  { transform: scale(1.1) translateY(-4px); opacity: 1; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "fps-game-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --prefix .. vite",
+    "build": "npx --prefix .. tsc --noEmit && npx --prefix .. vite build",
+    "preview": "npx --prefix .. vite preview",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "three": "^0.160.0",
+    "socket.io-client": "^4.7.2",
+    "zustand": "^4.4.7",
+    "cannon-es": "^0.20.0",
+    "postprocessing": "^6.33.3",
+    "axios": "^1.6.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "@types/three": "^0.160.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33"
+  }
+}
