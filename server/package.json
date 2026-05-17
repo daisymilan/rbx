@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "npx --prefix .. cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 ts-node-dev --respawn --transpile-only src/index.ts",
     "build": "tsc",
-    "start": "node dist/server/src/index.js",
+    "start": "node dist/src/index.js",
     "lint": "eslint src --ext .ts"
   },
   "dependencies": {

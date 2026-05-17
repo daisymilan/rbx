@@ -4,7 +4,7 @@
     "module": "commonjs",
     "lib": ["ES2020"],
     "outDir": "./dist",
-    "rootDir": "..",
+    "rootDir": ".",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
@@ -12,11 +12,8 @@
     "resolveJsonModule": true,
     "declaration": true,
     "declarationMap": true,
-    "sourceMap": true,
-    "paths": {
-      "@shared/*": ["../shared/*"]
-    }
+    "sourceMap": true
   },
-  "include": ["src/**/*", "../shared/**/*", "../assets/**/*"],
+  "include": ["src/**/*", "shared/**/*", "assets/**/*"],
   "exclude": ["node_modules", "dist"]
 }
